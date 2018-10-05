@@ -1,0 +1,8 @@
+- git status
+- git clone (dirrecion web) =clonación del respositorio a la maquina
+- git add . =sube todo lo nuevo en caso de se existente
+- git add (archivo cualquiera)
+- git add =saber lo que agregamos o eliminamos 
+- git commit -a -m "mensaje
+- git push = viaja  al  git
+- git pull
