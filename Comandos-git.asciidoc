@@ -6,3 +6,4 @@
 - git commit -a -m "mensaje
 - git push = viaja  al  git
 - git pull
+image::https://github.com/Gmsantos2/p-algoritmos-182/blob/master/images/imagen.PNG?raw=true[captura]
